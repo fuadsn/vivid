@@ -79,6 +79,11 @@ or in `%APPDATA%\vivid` on Windows systems.
 Custom color themes go into a `themes` subfolder, respectively.  You can also specify an explicit path to your custom theme: `vivid generate path/to/my_theme.yml`.
 As a starting point, you can use one of the [bundled themes](themes/).
 
+Quote hexadecimal color values in YAML (for example, `accent: '1e2030'` or
+`accent: '123456'` in the `colors` map). Otherwise, YAML can interpret a hex
+value as scientific notation or an integer instead of a string. Use the hex
+digits without a leading `#`, as in the bundled themes.
+
 
 ## Installation
 
